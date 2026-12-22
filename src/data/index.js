@@ -44,7 +44,7 @@ export const projects = [
     stack: ["FastAPI", "PostgreSQL", "Next.js", "Redis"],
     image: "/tareka.jpg",
     github: "",
-    live: "https://tareka.vercel.app/",
+    live: "https://www.tareka.directory/",
   },
   {
     id: 2, num: "02",
